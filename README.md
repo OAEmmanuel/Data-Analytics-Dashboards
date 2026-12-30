@@ -21,6 +21,7 @@ trends and transaction-frequency patterns
 
 The analysis was used to develop recommendations around onboarding and
 KYC completion, user engagement, retention, and customer segmentation.
+
 2. PwC Virtual Internship -- Power BI Dashboards
 Tool: Power BI
 
@@ -39,6 +40,7 @@ performance ratings, departments, and gender representation
 These dashboards demonstrate KPI development, data visualization,
 segmentation, performance monitoring, and business-focused analytical
 storytelling.
+
 3. Netflix Data Analysis Dashboard (2021)
 Tool: Tableau
 
